@@ -132,7 +132,7 @@ export default function App() {
       <header className="topbar">
         <div className="brand">
           <span className="brand-mark"><IconBox width={22} height={22} /></span>
-          <h1>Product Manager</h1>
+          <h1>Product Manager v1.0.1</h1>
         </div>
         <div className={`status ${health ? (dbOk ? 'ok' : 'bad') : 'wait'}`} title={health?.env ? `Environment: ${health.env}` : undefined}>
           <span className="pulse" />
